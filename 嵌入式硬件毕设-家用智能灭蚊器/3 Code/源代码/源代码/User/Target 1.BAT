@@ -1,0 +1,30 @@
+SET PATH=C:\Keil_v5\ARM\ARMCC\Bin;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\NVIDIA Corporation\NVIDIA NvDLISR;D:\Program Files\MATLAB\R2022a\runtime\win64;D:\Program Files\MATLAB\R2022a\bin;;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Users\qiuyi\AppData\Local\Microsoft\WindowsApps;
+SET CPU_TYPE=STM32F103C8
+SET CPU_VENDOR=STMicroelectronics
+SET UV2_TARGET=Target 1
+SET CPU_CLOCK=0x00B71B00
+"C:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\output\core_cm3.__i"
+"C:\Keil_v5\ARM\ARMCC\Bin\ArmAsm" --Via "..\output\startup_stm32f10x_md._ia"
+"C:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\output\misc.__i"
+"C:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\output\stm32f10x_adc.__i"
+"C:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\output\stm32f10x_exti.__i"
+"C:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\output\stm32f10x_gpio.__i"
+"C:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\output\stm32f10x_rcc.__i"
+"C:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\output\stm32f10x_rtc.__i"
+"C:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\output\stm32f10x_tim.__i"
+"C:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\output\stm32f10x_usart.__i"
+"C:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\output\stm32f10x_flash.__i"
+"C:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\output\adc.__i"
+"C:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\output\lcd1602.__i"
+"C:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\output\timer.__i"
+"C:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\output\gpio.__i"
+"C:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\output\ds18b20.__i"
+"C:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\output\main.__i"
+"C:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\output\stm32f10x_it.__i"
+"C:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\output\system_stm32f10x.__i"
+"C:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\output\oled.__i"
+"C:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\output\delay.__i"
+"C:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\output\sys.__i"
+"C:\Keil_v5\ARM\ARMCC\Bin\ArmCC" --Via "..\output\usart1.__i"
+"C:\Keil_v5\ARM\ARMCC\Bin\ArmLink" --Via "..\Output\³ÌÐò.lnp"
+"C:\Keil_v5\ARM\ARMCC\Bin\fromelf.exe" "..\Output\³ÌÐò.axf" --i32combined --output "..\Output\³ÌÐò.hex"

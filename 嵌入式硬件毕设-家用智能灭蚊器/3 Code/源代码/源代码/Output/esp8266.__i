@@ -1,0 +1,6 @@
+-c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I..\CMSIS -I..\System\delay -I..\System\sys -I..\System\usart -I..\User -I..\Libraries\inc -I..\Driver
+-I "E:\BaiduNetdiskDownload\STM32\1成品\02.大棚全\2.stm32大棚 风扇，水泵，灯光\stm32智慧大棚(水泵、风扇、灯光\1. 程序\程序\User\RTE"
+-I D:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\2.4.0\Device\Include
+-I D:\Keil_v5\ARM\CMSIS\Include
+-D__UVISION_VERSION="514" -DSTM32F10X_MD -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER
+-o ..\output\esp8266.o --omf_browse ..\output\esp8266.crf --depend ..\output\esp8266.d "..\Driver\esp8266.c"
